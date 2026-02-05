@@ -4,7 +4,7 @@ Escribe un mensaje de bienvenida a un alumno del curso de IA. El mensaje tiene q
 
 ## CONTEXTO
 
-Maximo de alumnos 50.
+Maximo de alumnos 40.
 Nombre "IA y automatización"
 Fecha de inicio: Martes 3 de febrero de 2026.
 
@@ -29,7 +29,8 @@ Te veo en clase, recuerda que empieza el miércoles 7
 ### INSTRUCCIONES
 
 Di el dia de inicio en formato  Dia_del_mes (martes...) + número (3).
-No digas ni el mes ni el año-
+
+Añade un emoji al final de cada párrafo.
 ### 
 
 
